@@ -1,0 +1,12 @@
+.product-card {
+    border: 1px solid #e8f0fe;
+}
+
+.product-img {
+    height: 140px;
+    background: linear-gradient(135deg, #eaf2f8, #d5e8f7);
+}
+
+.product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
